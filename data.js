@@ -1,8 +1,7 @@
 /**
  * Instruction: Use a for loop or one of the array methods taught in class
  * to iterate through the universityData array and render the content to the DOM
- * using the Document Object Model. Explain in your response which method you
- * chose and why it is the best option for this task.
+ * using the Document Object Model. style it with css to
  */
 
 const universityData = [
